@@ -6,6 +6,7 @@ Thumbs.db
 /old_sets/
 /ChatLogs/
 /node_modules/
+/coverage/
 
 # Server
 /server/node_modules/
